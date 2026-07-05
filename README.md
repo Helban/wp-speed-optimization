@@ -78,3 +78,7 @@ hand-rolled critical CSS get the page into the low-to-mid 70s, no further (criti
 inlined into the document hurt as much as it helped). Reaching the 90s in place needs a
 premium optimizer that automates critical CSS and JS delay. The other route is the lean
 rebuild, which removes the page-builder CSS entirely and reaches 99.
+
+---
+
+Built by Adam Kramarczyk. More WordPress speed work and live demos at [helban.dev](https://helban.dev).
