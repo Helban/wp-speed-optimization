@@ -1,0 +1,10 @@
+# The Lighthouse reports are evidence to click through from the case study, not pages
+# meant to rank. Measured in Search Console on 2026-09-07: reports/before.report was the
+# most-shown page of the whole helban.dev property, 164 impressions in three months,
+# titled "Lighthouse Report" in the results — a machine artifact standing in for the work.
+# noindex keeps them one click away and takes them out of search.
+#
+# Do NOT swap this for a robots.txt Disallow: a crawler that may not fetch the file never
+# reads this header, and an already indexed URL then stays in the index without a snippet.
+/reports/*
+  X-Robots-Tag: noindex
