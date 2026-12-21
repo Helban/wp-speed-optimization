@@ -29,7 +29,7 @@
   .top .wrap{display:flex; align-items:center; justify-content:space-between; min-height:58px; gap:14px}
   .top .mark{font-family:var(--mono); font-size:.86rem; letter-spacing:.06em; color:var(--ink)}
   .top .mark b{color:var(--good); font-weight:700}
-  .top nav a{font-family:var(--mono); font-size:.82rem; color:var(--muted); margin-left:20px}
+  .top nav a{white-space:nowrap; font-family:var(--mono); font-size:.82rem; color:var(--muted); margin-left:20px}
   .top nav a:hover{color:var(--ink)}
 
   /* hero */
@@ -107,8 +107,11 @@
   @media (max-width:760px){
     .gauges{grid-template-columns:1fr; max-width:320px; margin:0 auto}
     .bar-row{grid-template-columns:1fr; gap:6px}
-    .bar-val{position:static; justify-content:flex-end; padding:6px 0 0}
     .bar-track{height:34px}
+  }
+  @media (max-width:480px){
+    .top .mark b{display:none}
+    .top nav a{margin-left:14px}
   }
   @media (prefers-reduced-motion:reduce){ .bar-fill{transition:none} }
 </style>
