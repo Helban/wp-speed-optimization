@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WordPress speed optimization: 63 to 99 on mobile, a before and after</title>
-<meta name="description" content="The same WordPress page built three ways: a bloated Elementor site (mobile PageSpeed 63), the same site optimized in place (71), and a lean hand-coded rebuild (99). Methodology and Lighthouse reports.">
+<title>WordPress speed optimization: the same page at 63, 71 and 99</title>
+<meta name="description" content="The same landing page built three ways: a bloated Elementor site (Lighthouse mobile 63), that site optimized in place (71), and a hand-coded rebuild without WordPress (99). The Lighthouse reports are linked.">
 <link rel="icon" href="data:,">
 <style>
   :root{
@@ -37,7 +37,7 @@
   .hero h1{font-size:clamp(2.3rem,6vw,4rem); font-weight:800; letter-spacing:-.02em}
   .hero .big{display:block; margin-top:.18em; font-size:clamp(2.1rem,5.6vw,3.6rem)}
   .hero .big .n{font-variant-numeric:tabular-nums}
-  .hero .from{color:var(--poor)} .hero .to{color:var(--good)}
+  .hero .from{color:var(--poor)} .hero .mid{color:var(--mid)} .hero .to{color:var(--good)}
   .hero .arrow{color:var(--faint); margin:0 .18em}
   .hero p.sub{max-width:610px; color:var(--muted); font-size:1.1rem; margin:18px 0 0}
 
@@ -126,14 +126,14 @@
 <header class="hero">
   <div class="wrap">
     <p class="eyebrow">Case study · Core Web Vitals · mobile</p>
-    <h1>One WordPress page.
-      <span class="big">From <span class="n from">63</span><span class="arrow">→</span><span class="n to">99</span> on mobile.</span>
+    <h1>One page, built three ways.
+      <span class="big"><span class="n from">63</span><span class="arrow">→</span><span class="n mid">71</span> on WordPress, <span class="n to">99</span> without it.</span>
     </h1>
-    <p class="sub">The same landscaping homepage, built three ways: a typical bloated Elementor site, the same site optimized in place, and a lean hand-coded rebuild. Every number below is Lighthouse on the mobile profile.</p>
+    <p class="sub">First a typical bloated Elementor site, then the same site optimized in place, then a hand-coded copy without WordPress. The numbers come from local Lighthouse runs on the mobile profile, 29 June 2026.</p>
   </div>
 </header>
 
-<section class="block" aria-label="PageSpeed results">
+<section class="block" aria-label="Lighthouse results">
   <div class="wrap">
     <div class="gauges">
       <div class="gcard poor">
@@ -170,7 +170,7 @@
         </div>
         <div class="glabel">Lean rebuild</div>
         <div class="gsub">LCP 2.0 s · 461 KiB</div>
-        <div class="gtag">Hand-coded</div>
+        <div class="gtag">No WordPress</div>
       </div>
     </div>
   </div>
@@ -238,7 +238,7 @@
       </div>
       <div class="step good">
         <div class="seyebrow">Rebuild · 99</div>
-        <h3>Hand-coded, no page builder</h3>
+        <h3>Hand-coded, no WordPress</h3>
         <ul>
           <li>Same content and layout, hand-coded: one HTML file, CSS inlined, zero render-blocking.</li>
           <li>AVIF with WebP fallback, responsive hero with preload, system fonts.</li>
