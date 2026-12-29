@@ -2,13 +2,13 @@
 
 One landscaping homepage, built three ways, measured with Lighthouse on the mobile
 profile. A typical bloated Elementor site, the same site optimized in place, and a
-lean hand-coded rebuild of the same page.
+lean rebuild of the same page in plain HTML.
 
 | State | Performance | Accessibility | Best Practices | SEO | LCP | Page weight |
 |-------|------------:|--------------:|---------------:|----:|----:|------------:|
 | Before (bloated Elementor) | 63 | 96 | 100 | 85 | 26.5 s | 5,111 KiB |
 | In place (Elementor kept) | 71 | 96 | 100 | 85 | 5.9 s | 1,183 KiB |
-| Lean rebuild (hand-coded) | 99 | 100 | 100 | 100 | 2.0 s | 461 KiB |
+| Lean rebuild (plain HTML) | 99 | 100 | 100 | 100 | 2.0 s | 461 KiB |
 
 Page weight drops 77% in place and 91% with the rebuild. All three render the same
 full-width landing; only the build and the speed differ. Full write-up in
@@ -31,7 +31,7 @@ mu-plugins/            the in-place performance fixes, gated by an option flag
 scripts/               image tooling (Python: Pillow + httpx)
 rebuild/               the deployable static site
   index.html           the case study page
-  demo/                the lean hand-coded landing (the live demo)
+  demo/                the lean landing in plain HTML (the live demo)
   reports/             the three Lighthouse reports
 ```
 
