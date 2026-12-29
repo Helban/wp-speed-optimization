@@ -1,6 +1,6 @@
 """Generate AVIF + WebP images for the lean rebuild, at display sizes.
 
-The hand-coded rebuild controls exactly how each image is shown, so it ships
+The plain HTML rebuild controls exactly how each image is shown, so it ships
 modern formats (AVIF first, WebP fallback) at the right widths. AVIF roughly
 halves the hero bytes versus WebP, which is what pulls LCP down.
 
